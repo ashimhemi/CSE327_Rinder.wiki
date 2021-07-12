@@ -41,7 +41,7 @@ Naming conventions for drawables:
 Resource files in the values folder should be plural, e.g. strings.xml, styles.xml, colors.xml, dimens.xml, attrs.xml.
 
 ## 2.Code guidelines:
-## 1.Fields definition and naming:
+### a.Fields definition and naming:
 Fields should be defined at the top of the file and they should follow the naming rules listed below.
 * Private, non-static field names start with m.
 * Private, static field names start with s.
@@ -59,7 +59,7 @@ Example:
     protected int mProtected;
 }
 `
-## 2.Use spaces for indentation:
+### b.Use spaces for indentation:
 Use 4 space indents for blocks:
 `if (x == 1) {
     x++;
@@ -69,7 +69,7 @@ Use 8 space indents for line wraps:
 `Instrument i =
         someLongExpression(that, wouldNotFit, on, one, line);
 `
-## 3.Use standard brace style:
+### c.Use standard brace style:
 Braces go on the same line as the code before them.
 `class MyClass {
     int func() {
@@ -92,7 +92,7 @@ This is bad:
 if (condition)
     body();  // bad!
 `
-## 4.Class member ordering:
+### d.Class member ordering:
 
 There is no single correct solution for this but using a logical and consistent order will improve code learnability and readability. It is recommendable to use the following order:
 * Constants
@@ -106,7 +106,7 @@ There is no single correct solution for this but using a logical and consistent 
 
 If your class is extending an Android component such as an Activity or a Fragment, it is a good practice to order the override methods so that they match the component's lifecycle. For example, if you have an Activity that implements onCreate(), onDestroy(), onPause() and onResume().
 
-## 5.RxJava chains styling:
+### e.RxJava chains styling:
 Rx chains of operators require line-wrapping. Every operator must go in a new line and the line should be broken before the bracket.
 
 ## b. XML style rules:

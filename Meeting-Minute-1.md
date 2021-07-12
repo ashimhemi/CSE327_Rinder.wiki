@@ -14,31 +14,21 @@
 * Research about at least two coding standards.
 * Came up with at least one Documentation Tool (two if possible).
 
-Action                               Allocated team member(s)                 Deadline
-
-Research Coding Standards                 AIA, MI                             13/07/2021
-Documentation Tool                        TAP, UAL                            13/07/2021
-
-
-
-
-
-
 <table style="width:100%">
   <tr>
-    <th>Firstname</th>
-    <th>Lastname</th> 
-    <th>Age</th>
+    <th>Action</th>
+    <th>Allocated team member(s)</th> 
+    <th>Deadline</th>
   </tr>
   <tr>
-    <td>Jill</td>
-    <td>Smith</td>
-    <td>50</td>
+    <td>Research Coding Standards</td>
+    <td>AIA, MI </td>
+    <td>13/07/2021</td>
   </tr>
   <tr>
-    <td>Eve</td>
-    <td>Jackson</td>
-    <td>94</td>
+    <td>Documentation Tool</td>
+    <td>TAP, UAL</td>
+    <td>13/07/2021</td>
   </tr>
  
 </table>

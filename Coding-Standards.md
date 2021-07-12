@@ -49,11 +49,13 @@ Fields should be defined at the top of the file and they should follow the namin
 * Static final fields (constants) are ALL_CAPS_WITH_UNDERSCORES.
 
 Example:
-**public class MyClass {**<br>
-    **public static final int SOME_CONSTANT = 42;**<br>
-    **public int publicField;**<br>
-    **private static MyClass sSingleton;**<br>
-    **int mPackagePrivate;**<br>
-    **private int mPrivate;**<br>
-    **protected int mProtected;**<br>
-**}**<br>
+
+`public class MyClass {
+    public static final int SOME_CONSTANT = 42;
+    public int publicField;
+    private static MyClass sSingleton;
+    int mPackagePrivate;
+    private int mPrivate;
+    protected int mProtected;
+}
+`

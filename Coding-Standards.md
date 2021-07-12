@@ -59,3 +59,72 @@ Example:
     protected int mProtected;
 }
 `
+## 2.Use spaces for indentation:
+Use 4 space indents for blocks:
+`if (x == 1) {
+    x++;
+}
+`
+Use 8 space indents for line wraps:
+`Instrument i =
+        someLongExpression(that, wouldNotFit, on, one, line);
+`
+## 3.Use standard brace style:
+Braces go on the same line as the code before them.
+`class MyClass {
+    int func() {
+        if (something) {
+            // ...
+        } else if (somethingElse) {
+            // ...
+        } else {
+            // ...
+        }
+    }
+}
+`
+Braces around the statements are required unless the condition and the body fit on one line.
+
+If the condition and the body fit on one line and that line is shorter than the max line length, then braces are not required, e.g.
+`if (condition) body();
+This is bad:
+
+if (condition)
+    body();  // bad!
+`
+## 4.Class member ordering:
+
+There is no single correct solution for this but using a logical and consistent order will improve code learnability and readability. It is recommendable to use the following order:
+* Constants
+* Fields
+* Constructors
+* Override methods and callbacks (public or private)
+* Public methods
+* Private methods
+* Inner classes or interfaces <br>
+
+
+If your class is extending an Android component such as an Activity or a Fragment, it is a good practice to order the override methods so that they match the component's lifecycle. For example, if you have an Activity that implements onCreate(), onDestroy(), onPause() and onResume().
+
+## 5.RxJava chains styling:
+Rx chains of operators require line-wrapping. Every operator must go in a new line and the line should be broken before the bracket.
+
+## b. XML style rules:
+When an XML element doesn't have any contents, you must use self closing tags.
+
+This is good:
+`<TextView
+	android:id="@+id/text_view_profile"
+	android:layout_width="wrap_content"
+	android:layout_height="wrap_content" />
+`
+<br>
+This is bad:
+`<!-- Don\'t do this! -->
+<TextView
+    android:id="@+id/text_view_profile"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content" >
+</TextView>
+`
+

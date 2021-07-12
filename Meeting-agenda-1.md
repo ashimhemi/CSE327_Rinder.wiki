@@ -16,8 +16,6 @@ Date/Location: 11-July-2021 at 11:30
 
 * Decision about the programming language that the team will use in the project.
 
-* Decision about the frameworks (for implementation purposes) that the team will use in the project.
-
 
 **General Items**
 

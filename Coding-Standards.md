@@ -37,7 +37,7 @@ Naming conventions for drawables:
 </table>
 
 
-### f. Values files:
+### e. Values files:
 Resource files in the values folder should be plural, e.g. strings.xml, styles.xml, colors.xml, dimens.xml, attrs.xml.
 
 ## 2.Code guidelines:
@@ -109,7 +109,7 @@ If your class is extending an Android component such as an Activity or a Fragmen
 ### e.RxJava chains styling:
 Rx chains of operators require line-wrapping. Every operator must go in a new line and the line should be broken before the bracket.
 
-## b. XML style rules:
+## 3. XML style rules:
 When an XML element doesn't have any contents, you must use self closing tags.
 
 This is good:

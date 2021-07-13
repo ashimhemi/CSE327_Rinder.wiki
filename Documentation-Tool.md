@@ -16,7 +16,7 @@ Link: [Generate JavaDoc](https://www.youtube.com/watch?v=AnTRw2KAAuY&feature=you
 
 ### Source Code:
 
-<img src="https://drive.google.com/file/d/1vg2X-a2ItSA_WzOq6UJF_fDYiY5zFxAp/view?usp=sharing" alt="Lamp" width="32" height="32">
+<img src="https://ibb.co/sVq4Vsb" alt="Lamp" width="32" height="32">
 
 ### Documentation Output:
 

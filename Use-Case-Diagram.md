@@ -1,1 +1,1 @@
- ![](https://files.slack.com/files-pri/T0276QBLBD0-F029RFH4U2W/327_rinder_use_case.png)
+<a href="https://ibb.co/JxZNfJm"><img src="https://i.ibb.co/6vQ23Cr/327-rinder-use-case.jpg" alt="327-rinder-use-case" border="0"></a>

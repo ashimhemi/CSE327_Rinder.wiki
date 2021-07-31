@@ -1,1 +1,1 @@
-![CSE327_rinder Use case diagram](https://drive.google.com/file/d/1K5lVft9yd8fz9tF_hboOT9ffQQZwFNMK/view?usp=sharing)
+<img src="https://drive.google.com/file/d/1K5lVft9yd8fz9tF_hboOT9ffQQZwFNMK/view?usp=sharing" alt="usecase diagram" width="500" height="600">

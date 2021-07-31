@@ -1,1 +1,1 @@
-![](https://i.ibb.co/TvBRjLz/327-rinder-use-case-1.jpg)
+![](https://ibb.co/K0j74wC)

@@ -1,1 +1,1 @@
- ![](https://drive.google.com/file/d/1oddBNFIWYAZqHSHQFO5eHxqnh6bSM3bM/view?usp=sharing)
+ ![](https://files.slack.com/files-pri/T0276QBLBD0-F029RFH4U2W/327_rinder_use_case.png)

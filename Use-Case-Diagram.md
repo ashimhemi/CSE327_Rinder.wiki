@@ -1,1 +1,1 @@
-![327_rinder use case(1)](https://user-images.githubusercontent.com/75492135/128049569-b8875c4a-2e12-4061-8a8e-7bda89ee2186.jpeg)
+![327_rinder use case](https://user-images.githubusercontent.com/80418742/128054557-c7ca3211-dfc7-439e-9b44-b2d7216cc08e.jpeg)

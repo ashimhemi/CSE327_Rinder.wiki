@@ -1,1 +1,7 @@
-[UI Design](https://rinderworkspace.slack.com/files/U027DCYNZTN/F029V3YQ2GN/ui_design_for_rinder__hand_drawn__.pdf)
+![IMG_0125](https://user-images.githubusercontent.com/64974626/128052847-8f6f1f0b-0373-4940-a399-48e5520ef78a.JPG)
+![IMG_0126](https://user-images.githubusercontent.com/64974626/128052893-231d6c92-8ec0-411d-b8dd-097c0ae5dd98.JPG)
+![IMG_0127](https://user-images.githubusercontent.com/64974626/128052936-344f76dd-c8ba-42e9-99d1-528fc5b55e34.JPG)
+![IMG_0128](https://user-images.githubusercontent.com/64974626/128052956-95f8716a-2ec6-402f-a17d-22b8f3db47a5.JPG)
+![IMG_0129](https://user-images.githubusercontent.com/64974626/128052975-46f780cf-5c98-43be-89bf-c63fb723aa13.JPG)
+![IMG_0130](https://user-images.githubusercontent.com/64974626/128053023-0215718d-c720-4f07-bb50-91fce952246b.JPG)
+![IMG_0131](https://user-images.githubusercontent.com/64974626/128053052-8d69c1bf-1e9b-4cfa-947c-645a2e69c8df.JPG)

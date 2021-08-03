@@ -1,1 +1,1 @@
-<a href="https://ibb.co/fXJhmRJ"><img src="https://i.ibb.co/7Shw7ch/327-rinder-use-case-1.jpg" alt="327-rinder-use-case-1" border="0"></a>
+![327_rinder use case(1)](https://user-images.githubusercontent.com/75492135/128049569-b8875c4a-2e12-4061-8a8e-7bda89ee2186.jpeg)

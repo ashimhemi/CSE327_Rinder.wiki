@@ -1,1 +1,1 @@
-ggg
+[](https://rinderworkspace.slack.com/files/U027DCYNZTN/F029V3YQ2GN/ui_design_for_rinder__hand_drawn__.pdf)

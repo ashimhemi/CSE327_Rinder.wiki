@@ -1,0 +1,1 @@
+<a href="https://ibb.co/fXJhmRJ"><img src="https://i.ibb.co/7Shw7ch/327-rinder-use-case-1.jpg" alt="327-rinder-use-case-1" border="0"></a>

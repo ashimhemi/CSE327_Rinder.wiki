@@ -22,7 +22,7 @@ JUnit uses annotations to mark methods as test methods and to configure them. A 
 
 ![Screenshot 2021-09-05 at 22-32-48 Unit Testing with JUnit 4 - Tutorial](https://user-images.githubusercontent.com/80418742/132134460-a28c27e8-1bce-4ae0-a436-b0f1d571bed1.png)
 
-### * Assert statements
+* ### Assert statements
 JUnit provides static methods to test for certain conditions via the Assert class. These assert statements typically start with assert. They allow you to specify the error message, the expected and the actual result. An assertion method compares the actual value returned by a test to the expected value. It throws an AssertionException if the comparison fails.
 
 * ### JUnit test suites

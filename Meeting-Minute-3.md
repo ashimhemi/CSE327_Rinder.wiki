@@ -7,7 +7,7 @@ _Md. Asraful Islam Asif(AIA), Ummay Ashim Laila(UAL), Tasnim Alam Piyash(TAP), M
 **Start Time: 12.00 mm End Time: 12:30 am**
 
 ## Decisions
-* Unit testing tool “Appium” is selected for the project.
+* Unit testing tool “JUnit” is selected for the project.
 
 ### Actions
 * Complete Coding for each function.

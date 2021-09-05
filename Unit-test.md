@@ -16,12 +16,23 @@ One possible convention is to use the "should" in the test method name. For exam
 
 Another approach is to use "Given[ExplainYourInput]When[WhatIsDone]Then[ExpectedResult]" for the display name of the test method
 
-
-### Defining test methods:
+## Using JUnit 4
+* ### Defining test methods:
 JUnit uses annotations to mark methods as test methods and to configure them. A JUnit test is a method contained in a class which is only used for testing. This is called a Test class. To define that a certain method is a test method, annotate it with the @Test annotation. The following table gives an overview of the most important annotations in JUnit for the 4.x and 5.x versions. All these annotations can be used on methods. 
 
 ![Screenshot 2021-09-05 at 22-32-48 Unit Testing with JUnit 4 - Tutorial](https://user-images.githubusercontent.com/80418742/132134460-a28c27e8-1bce-4ae0-a436-b0f1d571bed1.png)
 
+### * Assert statements
+JUnit provides static methods to test for certain conditions via the Assert class. These assert statements typically start with assert. They allow you to specify the error message, the expected and the actual result. An assertion method compares the actual value returned by a test to the expected value. It throws an AssertionException if the comparison fails.
+
+* ### JUnit test suites
+Running a test suite executes all test classes in that suite in the specified order. A test suite can also contain other test suites.
+
+* ### Disabling tests
+The @Ignore annotation allow to statically ignore a test. Alternatively you can use Assume.assumeFalse or Assume.assumeTrue to define a condition for the test. Assume.assumeFalse marks the test as invalid, if its condition evaluates to true. Assume.assumeTrue evaluates the test as invalid if its condition evaluates to false.
+
+* ### Parameterized test
+JUnit allows you to use parameters in a tests class. This class can contain one test method and this method is executed with the different parameters provided. You mark a test class as a parameterized test with the @RunWith(Parameterized.class) annotation.
 
 ### Dependencies:
 Whenever to start a new Android Studio Project, JUnit dependency is already present in the build.gradle(also Expresso Dependency). 
